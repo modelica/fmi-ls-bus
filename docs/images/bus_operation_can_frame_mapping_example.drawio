@@ -1,10 +1,10 @@
-<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36 Edg/144.0.0.0" version="29.3.8">
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36 Edg/144.0.0.0">
   <diagram name="Page-1" id="7bTmnAXek1JWlI7TwWE4">
-    <mxGraphModel dx="1279" dy="719" grid="1" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="none" math="0" shadow="0">
+    <mxGraphModel dx="477" dy="269" grid="1" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="none" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="ZedA4VMdX3rfLIul-dvv-466" connectable="0" parent="1" style="group" value="" vertex="1">
+        <mxCell id="ZedA4VMdX3rfLIul-dvv-466" connectable="0" parent="1" style="group;spacingTop=-2;" value="" vertex="1">
           <mxGeometry height="222" width="430.11" x="58" y="454" as="geometry" />
         </mxCell>
         <mxCell id="ZedA4VMdX3rfLIul-dvv-381" parent="ZedA4VMdX3rfLIul-dvv-466" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#E6E6E6;" value="OP&lt;div&gt;Code&lt;/div&gt;" vertex="1">
@@ -16,10 +16,10 @@
         <mxCell id="ZedA4VMdX3rfLIul-dvv-383" parent="ZedA4VMdX3rfLIul-dvv-466" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;horizontal=1;fillColor=#D5E8D4;" value="ID" vertex="1">
           <mxGeometry height="35" width="50" x="165.11" y="38" as="geometry" />
         </mxCell>
-        <mxCell id="ZedA4VMdX3rfLIul-dvv-385" parent="ZedA4VMdX3rfLIul-dvv-466" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;horizontal=0;fillColor=#D5E8D4;" value="RTR" vertex="1">
+        <mxCell id="ZedA4VMdX3rfLIul-dvv-385" parent="ZedA4VMdX3rfLIul-dvv-466" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;horizontal=0;fillColor=#D5E8D4;spacingTop=-2;" value="RTR&lt;sup&gt;&lt;font style=&quot;font-size: 6px;&quot;&gt;*&lt;/font&gt;&lt;/sup&gt;" vertex="1">
           <mxGeometry height="35" width="20" x="215.11" y="38" as="geometry" />
         </mxCell>
-        <mxCell id="ZedA4VMdX3rfLIul-dvv-386" parent="ZedA4VMdX3rfLIul-dvv-466" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;horizontal=0;fillColor=#D5E8D4;" value="IDE" vertex="1">
+        <mxCell id="ZedA4VMdX3rfLIul-dvv-386" parent="ZedA4VMdX3rfLIul-dvv-466" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;horizontal=0;fillColor=#D5E8D4;spacingTop=-2;" value="IDE&lt;sup&gt;&lt;font style=&quot;font-size: 6px;&quot;&gt;*&lt;/font&gt;&lt;/sup&gt;" vertex="1">
           <mxGeometry height="35" width="20" x="235.11" y="38" as="geometry" />
         </mxCell>
         <mxCell id="ZedA4VMdX3rfLIul-dvv-387" parent="ZedA4VMdX3rfLIul-dvv-466" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;horizontal=1;fillColor=#FFF2CC;" value="Data&lt;br&gt;Length" vertex="1">
@@ -152,7 +152,7 @@
           <mxGeometry height="10" width="47" x="281" y="190" as="geometry" />
         </mxCell>
         <mxCell id="ZedA4VMdX3rfLIul-dvv-429" parent="ZedA4VMdX3rfLIul-dvv-466" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=8;fontColor=#999999;" value="Acknowlege Field" vertex="1">
-          <mxGeometry height="10" width="47" x="336" y="186" as="geometry" />
+          <mxGeometry height="10" width="47" x="337" y="185" as="geometry" />
         </mxCell>
         <mxCell id="ZedA4VMdX3rfLIul-dvv-430" edge="1" parent="ZedA4VMdX3rfLIul-dvv-466" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.083;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#999999;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
@@ -319,7 +319,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="D2ggvRHRVserY3_JEDGq-79" connectable="0" parent="1" style="group" value="" vertex="1">
-          <mxGeometry height="63.5" width="149" x="366" y="679" as="geometry" />
+          <mxGeometry height="63.5" width="149" x="366" y="686" as="geometry" />
         </mxCell>
         <mxCell id="D2ggvRHRVserY3_JEDGq-68" parent="D2ggvRHRVserY3_JEDGq-79" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;horizontal=1;fillColor=#D5E8D4;container=0;" value="" vertex="1">
           <mxGeometry height="13" width="23" y="8.5" as="geometry" />
@@ -338,6 +338,9 @@
         </mxCell>
         <mxCell id="D2ggvRHRVserY3_JEDGq-78" parent="D2ggvRHRVserY3_JEDGq-79" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Not required/used" vertex="1">
           <mxGeometry height="30" width="124" x="25" y="33.5" as="geometry" />
+        </mxCell>
+        <mxCell id="r2s-4fiK-93z6mWCtbDm-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;* The order of RTR and IDE argument has been swapped in this figure for simpler presentation&lt;/font&gt;" vertex="1">
+          <mxGeometry height="18" width="306" x="60" y="675" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
