@@ -275,8 +275,28 @@ local function decode_eth(tree, buffer, operation_code, operation_length)
         add_bytes(tree, fields.eth_mdi_mode, buffer, 9, 1, operation_length)
         add_le(tree, fields.eth_phy_types_length, buffer, 10, 2, operation_length)
         if operation_length >= 12 then
-            local phy_types_length = buffer(10, 2):le_uint()
-            add_bytes(tree, fields.eth_phy_types, buffer, 12, math.min(phy_types_length, operation_length - 12), operation_length)
+            local length = buffer(10, 2):le_uint()
+            local offset, limit = 12, 12 + length
+
+            if length == 0 or limit > operation_length then
+                tree:add_expert_info(PI_MALFORMED, PI_ERROR, "Invalid PHY types length")
+                return
+            end
+
+            while offset < limit do
+                local terminator = offset
+                while terminator < limit and buffer(terminator, 1):uint() ~= 0 do
+                    terminator = terminator + 1
+                end
+
+                if terminator == limit or terminator == offset then
+                    tree:add_expert_info(PI_MALFORMED, PI_ERROR, "Invalid PHY type string")
+                    return
+                end
+
+                tree:add(fields.eth_phy_types, buffer(offset, terminator - offset))
+                offset = terminator + 1
+            end
         end
     end
 end
