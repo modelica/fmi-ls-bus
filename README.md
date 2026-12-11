@@ -96,8 +96,9 @@ Additionally, any FMU importer that supports the necessary FMI 3.0 features, suc
 [PMSF FMI Bench](https://pmsf.eu/products/fmibench/)|Importer/Exporter| ![Direct Communication](landingpage/DC.svg) ![Bus Simulation FMU](landingpage/BSF.svg) <br> ![High-Cut](landingpage/HC.svg) ![Low-Cut: CAN](landingpage/LC_CAN.svg) | -
 [Synopsys Silver](https://www.synopsys.com/verification/virtual-prototyping/silver.html)|Importer| ![Integrated Bus Simulation](landingpage/IBS.svg) <br> ![Low-Cut: CAN](landingpage/LC_CAN.svg) | -
 [tracetronic ecu.test](https://www.tracetronic.com/products/ecu-test/)|Importer| ![Integrated Bus Simulation](landingpage/IBS.svg) <br> ![Low-Cut: CAN](landingpage/LC_CAN.svg)| Available since ecu.test 2025.3
+[Vector CANoe](https://www.vector.com/en/product/canoe/)|Importer| ![Direct Communication](landingpage/DC.svg) ![Bus Simulation FMU](landingpage/BSF.svg) ![Integrated Bus Simulation](landingpage/IBS.svg) <br> ![High-Cut](landingpage/HC.svg) ![Low-Cut: CAN](landingpage/LC_CAN.svg)  | -
 [Vector SIL Kit FMU Importer](https://github.com/vectorgrp/sil-kit-fmu-importer)|Importer| ![Integrated Bus Simulation](landingpage/IBS.svg) <br> ![Low-Cut: CAN](landingpage/LC_CAN.svg) ![Low-Cut: Ethernet](landingpage/LC_Ethernet_Prerelease.svg) ![Low-Cut: LIN](landingpage/LC_LIN_Prerelease.svg)| Open-source software
-[Vector vVIRTUALtarget](https://www.vector.com/at/en/products/products-a-z/software/vvirtualtarget/)|Exporter| ![Low-Cut: CAN](landingpage/LC_CAN.svg) ![Low-Cut: Ethernet](landingpage/LC_Ethernet_Prerelease.svg) ![Low-Cut: LIN](landingpage/LC_LIN_Prerelease.svg)| 
+[Vector vVIRTUALtarget](https://www.vector.com/at/en/products/products-a-z/software/vvirtualtarget/)|Exporter| ![Low-Cut: CAN](landingpage/LC_CAN.svg) ![Low-Cut: Ethernet](landingpage/LC_Ethernet_Prerelease.svg) ![Low-Cut: LIN](landingpage/LC_LIN_Prerelease.svg) | - 
 
 <table>
   <tr>
