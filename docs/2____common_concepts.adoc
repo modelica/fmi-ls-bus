@@ -32,8 +32,12 @@ In such a setup, the High-Cut signal variables will miss all but the last value 
 
 === General Recommendations regarding Clocks [[common-concepts-general-recommendations]]
 
-If `triggered` output Clocks are used, the importer must ensure to schedule and potentially roll-back FMUs that have advanced their `fmi3DoStep` past such a (surprising) `triggered` Clock activation from another FMU.
-It is strongly recommended to avoid using `triggered` output Clocks and to instead use `time-based` Clocks to avoid these complications and potential performance problems.
+If `triggered` output Clocks are used in combination with `early return`, the importer must ensure to schedule and potentially roll-back FMUs that have advanced their `fmi3DoStep` past such a (surprising) `triggered` Clock activation from another FMU.
+It is strongly recommended to avoid using `triggered` output Clocks in combination with `early return`.
+Using `triggered` output clocks without an `early return` results in a clock always ticking after a `fmi3DoStep`; this can lead to differences in the timing behavior of the bus simulation when the `communicationStepSize` is changed.
+This is not necessarily a problem and may be perfectly acceptable.
+
+To ensure consistent temporal bus behavior in various FMI importers we recommend to instead use `time-based` Clocks to avoid these complications and potential performance problems.
 For time-based Clocks, the event times are known before a simulation step is started, and the importer can adapt the next `communicationStepSize` for all networked FMUs accordingly.
 
 A `time-based` Clock can be `periodic` or `aperiodic`.
